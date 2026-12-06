@@ -1,0 +1,179 @@
+{
+  "accepted_patches": 1658,
+  "total_loss_area_ha": 464.68,
+  "small_01_05ha_patches": 1499,
+  "small_01_05ha_pct": 90.4,
+  "shadow_artifacts_rejected_count": 93,
+  "shadow_artifacts_rejected_ha": 15.48,
+  "sar_confirmed_patches": 1066,
+  "sar_confirmed_pct": 64.3,
+  "firms_matched_patches": 131,
+  "in_protected_area_patches": 35,
+  "in_protected_area_ha": 8.3,
+  "hansen_overlap_patches": 19,
+  "hansen_overlap_ha": 9.85,
+  "by_cause": {
+    "fire": {
+      "patch_count": 238,
+      "area_ha": 95.55
+    },
+    "construction": {
+      "patch_count": 257,
+      "area_ha": 82.3
+    },
+    "logging": {
+      "patch_count": 1013,
+      "area_ha": 249.17
+    },
+    "natural_degradation": {
+      "patch_count": 150,
+      "area_ha": 37.66
+    }
+  },
+  "by_year": [
+    {
+      "year": 2019,
+      "fire_ha": 30.22,
+      "construction_ha": 18.2,
+      "logging_ha": 179.22,
+      "natural_degradation_ha": 34.94,
+      "total_area_ha": 262.58,
+      "patch_count": 1043,
+      "hansen_gfc_ha": 19.89
+    },
+    {
+      "year": 2020,
+      "fire_ha": 2.57,
+      "construction_ha": 2.54,
+      "logging_ha": 3.98,
+      "natural_degradation_ha": 0.34,
+      "total_area_ha": 9.43,
+      "patch_count": 43,
+      "hansen_gfc_ha": 0.27
+    },
+    {
+      "year": 2021,
+      "fire_ha": 1.6,
+      "construction_ha": 6.59,
+      "logging_ha": 5.85,
+      "natural_degradation_ha": 0.0,
+      "total_area_ha": 14.04,
+      "patch_count": 42,
+      "hansen_gfc_ha": 0.0
+    },
+    {
+      "year": 2022,
+      "fire_ha": 2.69,
+      "construction_ha": 7.78,
+      "logging_ha": 4.31,
+      "natural_degradation_ha": 0.0,
+      "total_area_ha": 14.78,
+      "patch_count": 58,
+      "hansen_gfc_ha": 0.0
+    },
+    {
+      "year": 2023,
+      "fire_ha": 15.15,
+      "construction_ha": 4.45,
+      "logging_ha": 18.55,
+      "natural_degradation_ha": 0.0,
+      "total_area_ha": 38.15,
+      "patch_count": 58,
+      "hansen_gfc_ha": 0.0
+    },
+    {
+      "year": 2024,
+      "fire_ha": 10.05,
+      "construction_ha": 23.25,
+      "logging_ha": 9.55,
+      "natural_degradation_ha": 0.0,
+      "total_area_ha": 42.85,
+      "patch_count": 115,
+      "hansen_gfc_ha": 2.7
+    },
+    {
+      "year": 2025,
+      "fire_ha": 33.27,
+      "construction_ha": 19.49,
+      "logging_ha": 27.71,
+      "natural_degradation_ha": 2.38,
+      "total_area_ha": 82.85,
+      "patch_count": 299,
+      "hansen_gfc_ha": 7.92
+    }
+  ],
+  "by_subzone": [
+    {
+      "subzone_name": "Chatkal Valley (Ugam-Chatkal NP)",
+      "fire_ha": 2.43,
+      "construction_ha": 0.21,
+      "logging_ha": 3.04,
+      "natural_degradation_ha": 0.0,
+      "total_area_ha": 5.68,
+      "patch_count": 33
+    },
+    {
+      "subzone_name": "Chimgan, Beldersay & Charvak Shore",
+      "fire_ha": 35.5,
+      "construction_ha": 68.97,
+      "logging_ha": 114.83,
+      "natural_degradation_ha": 21.89,
+      "total_area_ha": 241.19,
+      "patch_count": 816
+    },
+    {
+      "subzone_name": "Koksu Valley (Ugam-Chatkal NP)",
+      "fire_ha": 2.07,
+      "construction_ha": 0.0,
+      "logging_ha": 11.83,
+      "natural_degradation_ha": 2.97,
+      "total_area_ha": 16.87,
+      "patch_count": 85
+    },
+    {
+      "subzone_name": "Other Bostanlyk Foothills & Ridges",
+      "fire_ha": 28.31,
+      "construction_ha": 11.13,
+      "logging_ha": 29.86,
+      "natural_degradation_ha": 2.08,
+      "total_area_ha": 71.38,
+      "patch_count": 217
+    },
+    {
+      "subzone_name": "Pskem Valley (Ugam-Chatkal NP)",
+      "fire_ha": 27.24,
+      "construction_ha": 1.99,
+      "logging_ha": 89.61,
+      "natural_degradation_ha": 10.72,
+      "total_area_ha": 129.56,
+      "patch_count": 507
+    }
+  ],
+  "elapsed_s": 286.0,
+  "outputs": {
+    "bostanlyk_loss_year_2019_2025.tif": {
+      "bytes": 796281,
+      "sha256": "d3d5d9dbc50c5a11a057281ece79c07be01e9052ae806c2ddae9a509759cac3c"
+    },
+    "bostanlyk_forest_loss.geojson": {
+      "bytes": 3609638,
+      "sha256": "e57449461a7331bfe1832c1529a7be92a241a0932e27b4216b95304b81a2fae6"
+    },
+    "bostanlyk_forest_loss_shp.zip": {
+      "bytes": 525412,
+      "sha256": "1084d658d7d6e89661aad6b2b4b7647151265deb09fe2547515361d1fffde0b8"
+    },
+    "bostanlyk_loss_summary.csv": {
+      "bytes": 7124,
+      "sha256": "241c598545f2fc8ad1c6aaf0284998ca0c26b2625f972edc4cfd76a738dae2c8"
+    },
+    "bostanlyk_loss_summary_by_year.csv": {
+      "bytes": 391,
+      "sha256": "0baa405b34e77248a208cc3c297f136d0f24b7588fd4ef0c39ea75b19d3f6c98"
+    },
+    "bostanlyk_loss_summary_by_subzone.csv": {
+      "bytes": 428,
+      "sha256": "0ec466339a779ec8483d1426779f84738905c5a0c68ae8b0991f91ece7a45a22"
+    }
+  }
+}

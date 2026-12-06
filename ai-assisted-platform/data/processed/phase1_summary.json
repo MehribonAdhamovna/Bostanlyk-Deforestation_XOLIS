@@ -1,0 +1,242 @@
+{
+  "target_district": "Bostanlyk District (Bo'stonliq Tumani)",
+  "crs_metric": "EPSG:32642",
+  "bostanlyk_area_km2": 4915.72,
+  "bostanlyk_area_ha": 491572.4,
+  "subzones": [
+    {
+      "id": "chimgan_beldersay_charvak",
+      "name": "Chimgan, Beldersay & Charvak Shore",
+      "area_ha": 106089.1
+    },
+    {
+      "id": "pskem_valley",
+      "name": "Pskem Valley (Ugam-Chatkal NP)",
+      "area_ha": 185192.3
+    },
+    {
+      "id": "koksu_valley",
+      "name": "Koksu Valley (Ugam-Chatkal NP)",
+      "area_ha": 27076.4
+    },
+    {
+      "id": "chatkal_valley",
+      "name": "Chatkal Valley (Ugam-Chatkal NP)",
+      "area_ha": 53766.7
+    },
+    {
+      "id": "other_bostanlyk",
+      "name": "Other Bostanlyk Foothills & Ridges",
+      "area_ha": 119447.9
+    }
+  ],
+  "osm": {
+    "roads_count": 11691,
+    "protected_areas_count": 20,
+    "protected_area_names": [
+      "Chotqol qo'riqxonasi",
+      "Jemchujina Chatkal",
+      "Ugam",
+      "Urung\u2018och",
+      "\u0427\u0430\u0442\u043a\u0430\u043b"
+    ]
+  },
+  "copernicus_dem_glo30": {
+    "dem_min_m": 566.6304321289062,
+    "dem_max_m": 4384.22705078125,
+    "mean_slope_deg": 26.49296760559082,
+    "shadow_risk_pct": 26.46063971054968
+  },
+  "esa_worldcover_2021": {
+    "trees_ha": 37244.31,
+    "valid_area_ha": 491573.52
+  },
+  "hansen_gfc": {
+    "version": "GFC-2025-v1.13",
+    "treecover2000_ge10_ha": 30012.12,
+    "treecover2000_ge30_ha": 11483.1,
+    "loss_2018_2025_ha_by_year": {
+      "2018": 0.63,
+      "2019": 19.89,
+      "2020": 0.27,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 2.7,
+      "2025": 7.92
+    },
+    "loss_2018_2025_total_ha": 31.41
+  },
+  "nasa_firms": {
+    "total_hotspots": 412,
+    "by_year": {
+      "2018": 48,
+      "2019": 37,
+      "2020": 24,
+      "2021": 42,
+      "2022": 44,
+      "2023": 41,
+      "2024": 68,
+      "2025": 108
+    },
+    "by_sensor": {
+      "viirs-snpp": 345,
+      "modis": 67
+    },
+    "source_files_loaded": 16
+  },
+  "processed_files": {
+    "bostanlyk_aspect_deg_30m.tif": {
+      "bytes": 19338699,
+      "sha256": "ac7ca11b3fa572894f76f8700bafc44d75a63777d4b90ee15fab9aca3b9872e8",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "float32"
+    },
+    "bostanlyk_boundary.geojson": {
+      "bytes": 74758,
+      "sha256": "a422c18fdcb5da05f28e07f711ee0b3ea333581e4d297024b4c3772bafcc77b2"
+    },
+    "bostanlyk_boundary_utm.gpkg": {
+      "bytes": 139264,
+      "sha256": "8e0fd096299af7f6e56b33e6f4a9b4936c4e00a6c768cad02f16cd9e66836641"
+    },
+    "bostanlyk_dem_30m.tif": {
+      "bytes": 18367707,
+      "sha256": "616778bdcd546be22933eed1233b3ca7f0627f647b8afcebfe43d987933712b0",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "float32"
+    },
+    "bostanlyk_firms_2018_2025.csv": {
+      "bytes": 26473,
+      "sha256": "1f155a98e8410e7bff253c30cb4b9ad25d8314676662e857468fd7555fef363c"
+    },
+    "bostanlyk_firms_2018_2025.geojson": {
+      "bytes": 128512,
+      "sha256": "d96508df43514d3745df0960eccae1717166e0b04e6701b77857486eca10c516"
+    },
+    "bostanlyk_hansen_lossyear_30m.tif": {
+      "bytes": 61374,
+      "sha256": "4c7b1393d58faffe831104fbfb840f66d5fe6aecf810bdf56c22502084a17fef",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "uint8"
+    },
+    "bostanlyk_hansen_treecover2000_30m.tif": {
+      "bytes": 520370,
+      "sha256": "e6d1634e887a6eaf0eebfe39a369f144dc883f416872ee5b29beea8f655de9a5",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "uint8"
+    },
+    "bostanlyk_illumination_30m.tif": {
+      "bytes": 18701240,
+      "sha256": "472985533543c75fc501ac01f447f718d67e1a6e843ce6e8c30b6fb71e6cb64f",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "float32"
+    },
+    "bostanlyk_protected_areas.geojson": {
+      "bytes": 24057,
+      "sha256": "84c5bf4a62c887789e3d648664a48cf1fcceb7e837f42cf8198303aff3e4d547"
+    },
+    "bostanlyk_protected_areas_utm.gpkg": {
+      "bytes": 114688,
+      "sha256": "24fb32cece208c085834f2432f52e6a32c9635f303721bae157c205b92ef021e"
+    },
+    "bostanlyk_roads.geojson": {
+      "bytes": 2476864,
+      "sha256": "dfe1d6ec81ccb343a6848c8bc2af8e8f2c91dc00eed4ecfc384d50af0e05812f"
+    },
+    "bostanlyk_roads_utm.gpkg": {
+      "bytes": 4763648,
+      "sha256": "a3b833550d552625ec1f8227df23f9ff07961ca9be251825d68cc3b433e05cfb"
+    },
+    "bostanlyk_shadow_mask_30m.tif": {
+      "bytes": 376215,
+      "sha256": "c520115fa4990c3f588e093157775bcef3f0eff0cb0d67a0136562e2644551fd",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "uint8"
+    },
+    "bostanlyk_slope_deg_30m.tif": {
+      "bytes": 19298376,
+      "sha256": "2975bcdb7e089cf0ec1f262c04e63abda213b0cf789b3047307fcf0b8e47f786",
+      "crs": "EPSG:32642",
+      "shape": [
+        4076,
+        4679
+      ],
+      "res_m": [
+        30.0,
+        30.0
+      ],
+      "dtype": "float32"
+    },
+    "bostanlyk_subzones.geojson": {
+      "bytes": 80850,
+      "sha256": "c28eb5364651dfd1092bff9cb0a0c1f58c74e8a71f23769a78f304de60e7ea85"
+    },
+    "bostanlyk_subzones_utm.gpkg": {
+      "bytes": 147456,
+      "sha256": "74685182cf0c808b8e0b943e590b0e1204460e8cc82a5ad90833ad990309dea8"
+    },
+    "bostanlyk_worldcover_10m.tif": {
+      "bytes": 3104311,
+      "sha256": "51b3fd9038cf2d42816980f975f0457b24cf77fbda15f6fbca998a9937cc97c0",
+      "crs": "EPSG:32642",
+      "shape": [
+        12228,
+        14037
+      ],
+      "res_m": [
+        10.0,
+        10.0
+      ],
+      "dtype": "uint8"
+    }
+  }
+}

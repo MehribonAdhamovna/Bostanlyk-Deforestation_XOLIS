@@ -1,0 +1,66 @@
+{
+  "2019": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2019-07-01 to 2019-08-31",
+    "scenes_count": 82,
+    "active_tiles": 13,
+    "elapsed_s": 87.8
+  },
+  "2020": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2020-07-01 to 2020-08-31",
+    "scenes_count": 59,
+    "active_tiles": 13,
+    "elapsed_s": 53.4
+  },
+  "2021": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2021-07-01 to 2021-08-31",
+    "scenes_count": 60,
+    "active_tiles": 13,
+    "elapsed_s": 63.4
+  },
+  "2022": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2022-07-01 to 2022-08-31",
+    "scenes_count": 64,
+    "active_tiles": 13,
+    "elapsed_s": 97.9
+  },
+  "2023": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2023-07-01 to 2023-08-31",
+    "scenes_count": 76,
+    "active_tiles": 13,
+    "elapsed_s": 108.5
+  },
+  "2024": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 20,
+    "summer_window": "2024-07-01 to 2024-08-31",
+    "scenes_count": 52,
+    "active_tiles": 13,
+    "elapsed_s": 68.4
+  },
+  "2025": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 10,
+    "summer_window": "2025-07-01 to 2025-08-31",
+    "scenes_count": 93,
+    "active_tiles": 78,
+    "elapsed_s": 231.3
+  },
+  "2018": {
+    "source": "COPERNICUS/S2_SR_HARMONIZED (GEE)",
+    "resolution_m": 10,
+    "summer_window": "2018-07-01 to 2018-08-31",
+    "scenes_count": 7,
+    "active_tiles": 78,
+    "elapsed_s": 247.1
+  }
+}

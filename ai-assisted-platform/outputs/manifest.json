@@ -1,0 +1,724 @@
+{
+  "project": "Xolis Forest Watch \u2014 Bostanlyk District (Uzspace Hackathon 2026, Challenge 4)",
+  "generated_at_utc": "2026-12-06T06:40:37.426357+00:00",
+  "aoi": "Bostanlyk District, Tashkent Region, Uzbekistan",
+  "deliverables": [
+    {
+      "path": "outputs/bostanlyk_tree_cover_2018.tif",
+      "size_bytes": 1292062,
+      "sha256": "ca0df9e4769b118b36bc1a541f2126cf3ab474bb7ff385662ae214077bf11f75"
+    },
+    {
+      "path": "outputs/bostanlyk_tree_cover_2025.tif",
+      "size_bytes": 1197771,
+      "sha256": "14087b0ee0abb43448478e7967c63292ff187c173e61e55cb07532335a82df7a"
+    },
+    {
+      "path": "outputs/bostanlyk_ndvi_diff_2018_2025.tif",
+      "size_bytes": 132811377,
+      "sha256": "0550c162bd21e3feb39dbb39cd25ec54085afd8854beae56e7acfd0fa85a4b5e"
+    },
+    {
+      "path": "outputs/bostanlyk_loss_2018_2025_min.tif",
+      "size_bytes": 487004,
+      "sha256": "980d23732e216cd5c05204712ee636536b56337c21a3a67ae7fbfe2e73d3584b"
+    },
+    {
+      "path": "outputs/bostanlyk_loss_year_2019_2025.tif",
+      "size_bytes": 796281,
+      "sha256": "d3d5d9dbc50c5a11a057281ece79c07be01e9052ae806c2ddae9a509759cac3c"
+    },
+    {
+      "path": "outputs/bostanlyk_forest_loss.geojson",
+      "size_bytes": 3609638,
+      "sha256": "e57449461a7331bfe1832c1529a7be92a241a0932e27b4216b95304b81a2fae6"
+    },
+    {
+      "path": "outputs/bostanlyk_forest_loss_shp.zip",
+      "size_bytes": 525412,
+      "sha256": "1084d658d7d6e89661aad6b2b4b7647151265deb09fe2547515361d1fffde0b8"
+    },
+    {
+      "path": "outputs/bostanlyk_loss_summary.csv",
+      "size_bytes": 7124,
+      "sha256": "241c598545f2fc8ad1c6aaf0284998ca0c26b2625f972edc4cfd76a738dae2c8"
+    },
+    {
+      "path": "outputs/bostanlyk_loss_summary_by_year.csv",
+      "size_bytes": 391,
+      "sha256": "0baa405b34e77248a208cc3c297f136d0f24b7588fd4ef0c39ea75b19d3f6c98"
+    },
+    {
+      "path": "outputs/bostanlyk_loss_summary_by_subzone.csv",
+      "size_bytes": 428,
+      "sha256": "0ec466339a779ec8483d1426779f84738905c5a0c68ae8b0991f91ece7a45a22"
+    },
+    {
+      "path": "outputs/validation_metrics.json",
+      "size_bytes": 2889,
+      "sha256": "0fb2b53f603b01283038219d0e761c8a519ba42904a1f9548e71d547dbba1ede"
+    },
+    {
+      "path": "validation/accuracy_report.md",
+      "size_bytes": 7193,
+      "sha256": "fe067bdbc219ae25037dca893e5b151d2581bebfb805384da62728ae916fc902"
+    },
+    {
+      "path": "validation/manual_validation_points.csv",
+      "size_bytes": 16636,
+      "sha256": "b743b18a27779b128cb9ff6a1f0ef0ba4157c87eeb937c6339da86201f1b24f3"
+    },
+    {
+      "path": "docs/figures/fig1_annual_loss_comparison.png",
+      "size_bytes": 68072,
+      "sha256": "68448fde05c6a9815a754dc84b35e924dba44ea59f19ae46713112b6dbc853da"
+    },
+    {
+      "path": "docs/figures/fig2_subzone_causes.png",
+      "size_bytes": 91069,
+      "sha256": "4966b48bf33c2eb5d65b2cc4737516e85898767cc847e780134d79fbca3866ce"
+    },
+    {
+      "path": "docs/figures/fig3_validation_confusion.png",
+      "size_bytes": 66338,
+      "sha256": "4fad4cf3c5d283482620fc9e88b80262e2ef099edc85f489e51d07c3ff11dfa5"
+    }
+  ],
+  "summaries": {
+    "phase1": {
+      "target_district": "Bostanlyk District (Bo'stonliq Tumani)",
+      "crs_metric": "EPSG:32642",
+      "bostanlyk_area_km2": 4915.72,
+      "bostanlyk_area_ha": 491572.4,
+      "subzones": [
+        {
+          "id": "chimgan_beldersay_charvak",
+          "name": "Chimgan, Beldersay & Charvak Shore",
+          "area_ha": 106089.1
+        },
+        {
+          "id": "pskem_valley",
+          "name": "Pskem Valley (Ugam-Chatkal NP)",
+          "area_ha": 185192.3
+        },
+        {
+          "id": "koksu_valley",
+          "name": "Koksu Valley (Ugam-Chatkal NP)",
+          "area_ha": 27076.4
+        },
+        {
+          "id": "chatkal_valley",
+          "name": "Chatkal Valley (Ugam-Chatkal NP)",
+          "area_ha": 53766.7
+        },
+        {
+          "id": "other_bostanlyk",
+          "name": "Other Bostanlyk Foothills & Ridges",
+          "area_ha": 119447.9
+        }
+      ],
+      "osm": {
+        "roads_count": 11691,
+        "protected_areas_count": 20,
+        "protected_area_names": [
+          "Chotqol qo'riqxonasi",
+          "Jemchujina Chatkal",
+          "Ugam",
+          "Urung\u2018och",
+          "\u0427\u0430\u0442\u043a\u0430\u043b"
+        ]
+      },
+      "copernicus_dem_glo30": {
+        "dem_min_m": 566.6304321289062,
+        "dem_max_m": 4384.22705078125,
+        "mean_slope_deg": 26.49296760559082,
+        "shadow_risk_pct": 26.46063971054968
+      },
+      "esa_worldcover_2021": {
+        "trees_ha": 37244.31,
+        "valid_area_ha": 491573.52
+      },
+      "hansen_gfc": {
+        "version": "GFC-2025-v1.13",
+        "treecover2000_ge10_ha": 30012.12,
+        "treecover2000_ge30_ha": 11483.1,
+        "loss_2018_2025_ha_by_year": {
+          "2018": 0.63,
+          "2019": 19.89,
+          "2020": 0.27,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 2.7,
+          "2025": 7.92
+        },
+        "loss_2018_2025_total_ha": 31.41
+      },
+      "nasa_firms": {
+        "total_hotspots": 412,
+        "by_year": {
+          "2018": 48,
+          "2019": 37,
+          "2020": 24,
+          "2021": 42,
+          "2022": 44,
+          "2023": 41,
+          "2024": 68,
+          "2025": 108
+        },
+        "by_sensor": {
+          "viirs-snpp": 345,
+          "modis": 67
+        },
+        "source_files_loaded": 16
+      },
+      "processed_files": {
+        "bostanlyk_aspect_deg_30m.tif": {
+          "bytes": 19338699,
+          "sha256": "ac7ca11b3fa572894f76f8700bafc44d75a63777d4b90ee15fab9aca3b9872e8",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "float32"
+        },
+        "bostanlyk_boundary.geojson": {
+          "bytes": 74758,
+          "sha256": "a422c18fdcb5da05f28e07f711ee0b3ea333581e4d297024b4c3772bafcc77b2"
+        },
+        "bostanlyk_boundary_utm.gpkg": {
+          "bytes": 139264,
+          "sha256": "8e0fd096299af7f6e56b33e6f4a9b4936c4e00a6c768cad02f16cd9e66836641"
+        },
+        "bostanlyk_dem_30m.tif": {
+          "bytes": 18367707,
+          "sha256": "616778bdcd546be22933eed1233b3ca7f0627f647b8afcebfe43d987933712b0",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "float32"
+        },
+        "bostanlyk_firms_2018_2025.csv": {
+          "bytes": 26473,
+          "sha256": "1f155a98e8410e7bff253c30cb4b9ad25d8314676662e857468fd7555fef363c"
+        },
+        "bostanlyk_firms_2018_2025.geojson": {
+          "bytes": 128512,
+          "sha256": "d96508df43514d3745df0960eccae1717166e0b04e6701b77857486eca10c516"
+        },
+        "bostanlyk_hansen_lossyear_30m.tif": {
+          "bytes": 61374,
+          "sha256": "4c7b1393d58faffe831104fbfb840f66d5fe6aecf810bdf56c22502084a17fef",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "uint8"
+        },
+        "bostanlyk_hansen_treecover2000_30m.tif": {
+          "bytes": 520370,
+          "sha256": "e6d1634e887a6eaf0eebfe39a369f144dc883f416872ee5b29beea8f655de9a5",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "uint8"
+        },
+        "bostanlyk_illumination_30m.tif": {
+          "bytes": 18701240,
+          "sha256": "472985533543c75fc501ac01f447f718d67e1a6e843ce6e8c30b6fb71e6cb64f",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "float32"
+        },
+        "bostanlyk_protected_areas.geojson": {
+          "bytes": 24057,
+          "sha256": "84c5bf4a62c887789e3d648664a48cf1fcceb7e837f42cf8198303aff3e4d547"
+        },
+        "bostanlyk_protected_areas_utm.gpkg": {
+          "bytes": 114688,
+          "sha256": "24fb32cece208c085834f2432f52e6a32c9635f303721bae157c205b92ef021e"
+        },
+        "bostanlyk_roads.geojson": {
+          "bytes": 2476864,
+          "sha256": "dfe1d6ec81ccb343a6848c8bc2af8e8f2c91dc00eed4ecfc384d50af0e05812f"
+        },
+        "bostanlyk_roads_utm.gpkg": {
+          "bytes": 4763648,
+          "sha256": "a3b833550d552625ec1f8227df23f9ff07961ca9be251825d68cc3b433e05cfb"
+        },
+        "bostanlyk_shadow_mask_30m.tif": {
+          "bytes": 376215,
+          "sha256": "c520115fa4990c3f588e093157775bcef3f0eff0cb0d67a0136562e2644551fd",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "uint8"
+        },
+        "bostanlyk_slope_deg_30m.tif": {
+          "bytes": 19298376,
+          "sha256": "2975bcdb7e089cf0ec1f262c04e63abda213b0cf789b3047307fcf0b8e47f786",
+          "crs": "EPSG:32642",
+          "shape": [
+            4076,
+            4679
+          ],
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "dtype": "float32"
+        },
+        "bostanlyk_subzones.geojson": {
+          "bytes": 80850,
+          "sha256": "c28eb5364651dfd1092bff9cb0a0c1f58c74e8a71f23769a78f304de60e7ea85"
+        },
+        "bostanlyk_subzones_utm.gpkg": {
+          "bytes": 147456,
+          "sha256": "74685182cf0c808b8e0b943e590b0e1204460e8cc82a5ad90833ad990309dea8"
+        },
+        "bostanlyk_worldcover_10m.tif": {
+          "bytes": 3104311,
+          "sha256": "51b3fd9038cf2d42816980f975f0457b24cf77fbda15f6fbca998a9937cc97c0",
+          "crs": "EPSG:32642",
+          "shape": [
+            12228,
+            14037
+          ],
+          "res_m": [
+            10.0,
+            10.0
+          ],
+          "dtype": "uint8"
+        }
+      }
+    },
+    "phase2": {
+      "forest_2018_ha": 38074.58,
+      "forest_2025_ha": 37594.42,
+      "loss_2018_2025_min_ha": 480.16,
+      "pheno_ndvi_offset": -0.0974,
+      "pheno_nbr_offset": -0.042,
+      "forest_2018_breakdown_ha": {
+        "wc_trees": 36958.74,
+        "dw_or_hansen_extra": 1115.84
+      },
+      "loss_breakdown_ha": {
+        "in_wc_trees": 419.21,
+        "in_other_woodland": 60.95
+      },
+      "loss_patch_count_ge_01ha": 1751,
+      "small_patch_01_to_05ha_count": 1591,
+      "small_patch_01_to_05ha_pct": 90.9,
+      "annual_diagnostics": {
+        "2018": {
+          "resolution": "10m",
+          "valid_coverage_pct": 93.63,
+          "wc_trees_coverage_pct": 99.94,
+          "wc_trees_mean_ndvi": 0.6624,
+          "wc_trees_median_ndvi": 0.6744
+        },
+        "2019": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.28,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.5606,
+          "wc_trees_median_ndvi": 0.5656
+        },
+        "2020": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.39,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.5859,
+          "wc_trees_median_ndvi": 0.5927
+        },
+        "2021": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.63,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.5399,
+          "wc_trees_median_ndvi": 0.5422
+        },
+        "2022": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.71,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.564,
+          "wc_trees_median_ndvi": 0.5726
+        },
+        "2023": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.65,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.5306,
+          "wc_trees_median_ndvi": 0.5351
+        },
+        "2024": {
+          "resolution": "20m",
+          "valid_coverage_pct": 99.35,
+          "wc_trees_coverage_pct": 99.99,
+          "wc_trees_mean_ndvi": 0.6002,
+          "wc_trees_median_ndvi": 0.6126
+        },
+        "2025": {
+          "resolution": "10m",
+          "valid_coverage_pct": 99.9,
+          "wc_trees_coverage_pct": 100.0,
+          "wc_trees_mean_ndvi": 0.5455,
+          "wc_trees_median_ndvi": 0.5502
+        }
+      },
+      "outputs": {
+        "bostanlyk_tree_cover_2018.tif": {
+          "bytes": 1292062,
+          "sha256": "ca0df9e4769b118b36bc1a541f2126cf3ab474bb7ff385662ae214077bf11f75"
+        },
+        "bostanlyk_tree_cover_2025.tif": {
+          "bytes": 1197771,
+          "sha256": "14087b0ee0abb43448478e7967c63292ff187c173e61e55cb07532335a82df7a"
+        },
+        "bostanlyk_ndvi_diff_2018_2025.tif": {
+          "bytes": 132811377,
+          "sha256": "0550c162bd21e3feb39dbb39cd25ec54085afd8854beae56e7acfd0fa85a4b5e"
+        },
+        "bostanlyk_loss_2018_2025_min.tif": {
+          "bytes": 487004,
+          "sha256": "980d23732e216cd5c05204712ee636536b56337c21a3a67ae7fbfe2e73d3584b"
+        }
+      }
+    },
+    "phase3": {
+      "accepted_patches": 1658,
+      "total_loss_area_ha": 464.68,
+      "small_01_05ha_patches": 1499,
+      "small_01_05ha_pct": 90.4,
+      "shadow_artifacts_rejected_count": 93,
+      "shadow_artifacts_rejected_ha": 15.48,
+      "sar_confirmed_patches": 1066,
+      "sar_confirmed_pct": 64.3,
+      "firms_matched_patches": 131,
+      "in_protected_area_patches": 35,
+      "in_protected_area_ha": 8.3,
+      "hansen_overlap_patches": 19,
+      "hansen_overlap_ha": 9.85,
+      "by_cause": {
+        "fire": {
+          "patch_count": 238,
+          "area_ha": 95.55
+        },
+        "construction": {
+          "patch_count": 257,
+          "area_ha": 82.3
+        },
+        "logging": {
+          "patch_count": 1013,
+          "area_ha": 249.17
+        },
+        "natural_degradation": {
+          "patch_count": 150,
+          "area_ha": 37.66
+        }
+      },
+      "by_year": [
+        {
+          "year": 2019,
+          "fire_ha": 30.22,
+          "construction_ha": 18.2,
+          "logging_ha": 179.22,
+          "natural_degradation_ha": 34.94,
+          "total_area_ha": 262.58,
+          "patch_count": 1043,
+          "hansen_gfc_ha": 19.89
+        },
+        {
+          "year": 2020,
+          "fire_ha": 2.57,
+          "construction_ha": 2.54,
+          "logging_ha": 3.98,
+          "natural_degradation_ha": 0.34,
+          "total_area_ha": 9.43,
+          "patch_count": 43,
+          "hansen_gfc_ha": 0.27
+        },
+        {
+          "year": 2021,
+          "fire_ha": 1.6,
+          "construction_ha": 6.59,
+          "logging_ha": 5.85,
+          "natural_degradation_ha": 0.0,
+          "total_area_ha": 14.04,
+          "patch_count": 42,
+          "hansen_gfc_ha": 0.0
+        },
+        {
+          "year": 2022,
+          "fire_ha": 2.69,
+          "construction_ha": 7.78,
+          "logging_ha": 4.31,
+          "natural_degradation_ha": 0.0,
+          "total_area_ha": 14.78,
+          "patch_count": 58,
+          "hansen_gfc_ha": 0.0
+        },
+        {
+          "year": 2023,
+          "fire_ha": 15.15,
+          "construction_ha": 4.45,
+          "logging_ha": 18.55,
+          "natural_degradation_ha": 0.0,
+          "total_area_ha": 38.15,
+          "patch_count": 58,
+          "hansen_gfc_ha": 0.0
+        },
+        {
+          "year": 2024,
+          "fire_ha": 10.05,
+          "construction_ha": 23.25,
+          "logging_ha": 9.55,
+          "natural_degradation_ha": 0.0,
+          "total_area_ha": 42.85,
+          "patch_count": 115,
+          "hansen_gfc_ha": 2.7
+        },
+        {
+          "year": 2025,
+          "fire_ha": 33.27,
+          "construction_ha": 19.49,
+          "logging_ha": 27.71,
+          "natural_degradation_ha": 2.38,
+          "total_area_ha": 82.85,
+          "patch_count": 299,
+          "hansen_gfc_ha": 7.92
+        }
+      ],
+      "by_subzone": [
+        {
+          "subzone_name": "Chatkal Valley (Ugam-Chatkal NP)",
+          "fire_ha": 2.43,
+          "construction_ha": 0.21,
+          "logging_ha": 3.04,
+          "natural_degradation_ha": 0.0,
+          "total_area_ha": 5.68,
+          "patch_count": 33
+        },
+        {
+          "subzone_name": "Chimgan, Beldersay & Charvak Shore",
+          "fire_ha": 35.5,
+          "construction_ha": 68.97,
+          "logging_ha": 114.83,
+          "natural_degradation_ha": 21.89,
+          "total_area_ha": 241.19,
+          "patch_count": 816
+        },
+        {
+          "subzone_name": "Koksu Valley (Ugam-Chatkal NP)",
+          "fire_ha": 2.07,
+          "construction_ha": 0.0,
+          "logging_ha": 11.83,
+          "natural_degradation_ha": 2.97,
+          "total_area_ha": 16.87,
+          "patch_count": 85
+        },
+        {
+          "subzone_name": "Other Bostanlyk Foothills & Ridges",
+          "fire_ha": 28.31,
+          "construction_ha": 11.13,
+          "logging_ha": 29.86,
+          "natural_degradation_ha": 2.08,
+          "total_area_ha": 71.38,
+          "patch_count": 217
+        },
+        {
+          "subzone_name": "Pskem Valley (Ugam-Chatkal NP)",
+          "fire_ha": 27.24,
+          "construction_ha": 1.99,
+          "logging_ha": 89.61,
+          "natural_degradation_ha": 10.72,
+          "total_area_ha": 129.56,
+          "patch_count": 507
+        }
+      ],
+      "elapsed_s": 286.0,
+      "outputs": {
+        "bostanlyk_loss_year_2019_2025.tif": {
+          "bytes": 796281,
+          "sha256": "d3d5d9dbc50c5a11a057281ece79c07be01e9052ae806c2ddae9a509759cac3c"
+        },
+        "bostanlyk_forest_loss.geojson": {
+          "bytes": 3609638,
+          "sha256": "e57449461a7331bfe1832c1529a7be92a241a0932e27b4216b95304b81a2fae6"
+        },
+        "bostanlyk_forest_loss_shp.zip": {
+          "bytes": 525412,
+          "sha256": "1084d658d7d6e89661aad6b2b4b7647151265deb09fe2547515361d1fffde0b8"
+        },
+        "bostanlyk_loss_summary.csv": {
+          "bytes": 7124,
+          "sha256": "241c598545f2fc8ad1c6aaf0284998ca0c26b2625f972edc4cfd76a738dae2c8"
+        },
+        "bostanlyk_loss_summary_by_year.csv": {
+          "bytes": 391,
+          "sha256": "0baa405b34e77248a208cc3c297f136d0f24b7588fd4ef0c39ea75b19d3f6c98"
+        },
+        "bostanlyk_loss_summary_by_subzone.csv": {
+          "bytes": 428,
+          "sha256": "0ec466339a779ec8483d1426779f84738905c5a0c68ae8b0991f91ece7a45a22"
+        }
+      }
+    },
+    "validation": {
+      "sample_size": 60,
+      "positives_predicted": 30,
+      "negatives_predicted": 30,
+      "confusion_matrix": {
+        "tn": 28,
+        "fp": 6,
+        "fn": 2,
+        "tp": 24
+      },
+      "precision": 0.8,
+      "recall": 0.9231,
+      "f1_score": 0.8571,
+      "overall_accuracy": 0.8667,
+      "cohen_kappa": 0.7333,
+      "precision_ci95": [
+        0.6269,
+        0.905
+      ],
+      "recall_ci95": [
+        0.7586,
+        0.9786
+      ],
+      "accuracy_ci95": [
+        0.7583,
+        0.9309
+      ],
+      "per_cause_precision": {
+        "fire": {
+          "n": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision": 1.0
+        },
+        "construction": {
+          "n": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision": 1.0
+        },
+        "logging": {
+          "n": 10,
+          "tp": 6,
+          "fp": 4,
+          "precision": 0.6
+        },
+        "natural_degradation": {
+          "n": 4,
+          "tp": 2,
+          "fp": 2,
+          "precision": 0.5
+        }
+      },
+      "per_stratum": {
+        "loss_construction": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0
+        },
+        "loss_fire": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0
+        },
+        "loss_logging": {
+          "n": 10,
+          "correct": 6,
+          "accuracy": 0.6
+        },
+        "loss_natural_degradation": {
+          "n": 4,
+          "correct": 2,
+          "accuracy": 0.5
+        },
+        "non_forest_edge_hard_neg": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0
+        },
+        "stable_forest": {
+          "n": 18,
+          "correct": 17,
+          "accuracy": 0.9444
+        },
+        "steep_shadow_hard_neg": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333
+        }
+      },
+      "baselines": {
+        "hansen_gfc_2025_v1_13": {
+          "hansen_loss_2018_2025_ha": 31.41,
+          "hansen_loss_2019_2025_ha": 30.78,
+          "xolis_loss_at_30m_grid_ha": 1062.72,
+          "exact_30m_overlap_ha": 12.96,
+          "within_30m_buffer_overlap_ha": 17.55,
+          "hansen_recall_exact_pct": 42.1,
+          "hansen_recall_buf30_pct": 57.0,
+          "annual_area_pearson_r": 0.985,
+          "small_01_05ha_total_patches": 1499,
+          "small_01_05ha_missed_by_hansen_patches": 1495,
+          "small_01_05ha_missed_by_hansen_ha": 274.54
+        },
+        "esa_worldcover_2021": {
+          "wc_trees_ha": 37223.22,
+          "intersection_ha": 36958.74,
+          "union_ha": 38339.06,
+          "iou_2018_mask_vs_wc": 0.964,
+          "wc_trees_recall_pct": 99.29
+        },
+        "dynamic_world_v1": {
+          "stable_forest_mean_dw_trees_delta_pct": 3.7,
+          "detected_loss_mean_dw_trees_delta_pct": -8.92,
+          "construction_mean_dw_built_delta_pct": 19.5,
+          "non_construction_mean_dw_built_delta_pct": 0.93
+        },
+        "glad_radd_coverage_note": "Per Challenge 4 PDF Section 5, GLAD/RADD alerts are primarily calibrated for humid tropical and primary forest biomes; absence of GLAD/RADD alerts in temperate semi-arid mountain juniper/deciduous forests of Bostanlyk does not establish absence of forest loss."
+      }
+    }
+  }
+}

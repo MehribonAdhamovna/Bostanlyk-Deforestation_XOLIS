@@ -1,0 +1,29 @@
+{
+  "hansen_gfc_2025_v1_13": {
+    "hansen_loss_2018_2025_ha": 31.41,
+    "hansen_loss_2019_2025_ha": 30.78,
+    "xolis_loss_at_30m_grid_ha": 1062.72,
+    "exact_30m_overlap_ha": 12.96,
+    "within_30m_buffer_overlap_ha": 17.55,
+    "hansen_recall_exact_pct": 42.1,
+    "hansen_recall_buf30_pct": 57.0,
+    "annual_area_pearson_r": 0.985,
+    "small_01_05ha_total_patches": 1499,
+    "small_01_05ha_missed_by_hansen_patches": 1495,
+    "small_01_05ha_missed_by_hansen_ha": 274.54
+  },
+  "esa_worldcover_2021": {
+    "wc_trees_ha": 37223.22,
+    "intersection_ha": 36958.74,
+    "union_ha": 38339.06,
+    "iou_2018_mask_vs_wc": 0.964,
+    "wc_trees_recall_pct": 99.29
+  },
+  "dynamic_world_v1": {
+    "stable_forest_mean_dw_trees_delta_pct": 3.7,
+    "detected_loss_mean_dw_trees_delta_pct": -8.92,
+    "construction_mean_dw_built_delta_pct": 19.5,
+    "non_construction_mean_dw_built_delta_pct": 0.93
+  },
+  "glad_radd_coverage_note": "Per Challenge 4 PDF Section 5, GLAD/RADD alerts are primarily calibrated for humid tropical and primary forest biomes; absence of GLAD/RADD alerts in temperate semi-arid mountain juniper/deciduous forests of Bostanlyk does not establish absence of forest loss."
+}

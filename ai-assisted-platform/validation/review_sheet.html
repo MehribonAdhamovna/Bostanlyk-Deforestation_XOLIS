@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Team Xolis — Bostanlyk 60-Point Validation Review</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 24px; }
+  h1 { margin-bottom: 6px; }
+  .sub { color: #94a3b8; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(600px, 1fr)); gap: 16px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 12px; }
+  .head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px; gap: 8px; flex-wrap: wrap; }
+  .head a { color: #38bdf8; text-decoration: none; }
+  .card img { width: 100%; border-radius: 6px; image-rendering: pixelated; }
+  .meta { font-size: 12px; color: #cbd5e1; margin-top: 8px; }
+  .badge { padding: 2px 6px; border-radius: 4px; font-weight: 600; font-size: 11px; }
+  .loss { background: #7f1d1d; color: #fecaca; }
+  .noloss { background: #14532d; color: #bbf7d0; }
+</style>
+</head>
+<body>
+  <h1>Team Xolis — Bostanlyk 60-Point Visual Validation Review</h1>
+  <p class="sub">Each card shows 640m x 640m (10 m/px) 2018 True-Color RGB, 2025 True-Color RGB, and dNDVI (2018-2025) with direct Google Maps high-res links.</p>
+  <div class="grid">
+        <div class="card" data-pid="pt_01">
+          <div class="head">
+            <span><b>pt_01</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.628353,69.955603,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.62835, 69.95560)</a>
+          </div>
+          <img src="chips/pt_01.png" alt="pt_01" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.31 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.340</b> | DW Trees: <b>16% -> 4%</b> |
+            SAR: <b>True</b> | FIRMS: <b>True</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_02">
+          <div class="head">
+            <span><b>pt_02</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.566007,69.737602,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.56601, 69.73760)</a>
+          </div>
+          <img src="chips/pt_02.png" alt="pt_02" />
+          <div class="meta">
+            Year: <b>2023</b> | Area: <b>0.12 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.429</b> | DW Trees: <b>14% -> 5%</b> |
+            SAR: <b>True</b> | FIRMS: <b>True</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_03">
+          <div class="head">
+            <span><b>pt_03</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.640752,69.753884,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.64075, 69.75388)</a>
+          </div>
+          <img src="chips/pt_03.png" alt="pt_03" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.029</b> | DW Trees: <b>32% -> 45%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_04">
+          <div class="head">
+            <span><b>pt_04</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.704891,69.979632,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.70489, 69.97963)</a>
+          </div>
+          <img src="chips/pt_04.png" alt="pt_04" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.082</b> | DW Trees: <b>41% -> 55%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_05">
+          <div class="head">
+            <span><b>pt_05</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.914801,70.340065,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.91480, 70.34006)</a>
+          </div>
+          <img src="chips/pt_05.png" alt="pt_05" />
+          <div class="meta">
+            Year: <b>2020</b> | Area: <b>0.26 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.480</b> | DW Trees: <b>57% -> 21%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_06">
+          <div class="head">
+            <span><b>pt_06</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.452309,70.200423,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.45231, 70.20042)</a>
+          </div>
+          <img src="chips/pt_06.png" alt="pt_06" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.003</b> | DW Trees: <b>20% -> 19%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_07">
+          <div class="head">
+            <span><b>pt_07</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.835865,70.280307,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.83586, 70.28031)</a>
+          </div>
+          <img src="chips/pt_07.png" alt="pt_07" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.048</b> | DW Trees: <b>66% -> 66%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_08">
+          <div class="head">
+            <span><b>pt_08</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Chatkal Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.443106,70.244305,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.44311, 70.24430)</a>
+          </div>
+          <img src="chips/pt_08.png" alt="pt_08" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.222</b> | DW Trees: <b>45% -> 48%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_09">
+          <div class="head">
+            <span><b>pt_09</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.792576,70.227693,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.79258, 70.22769)</a>
+          </div>
+          <img src="chips/pt_09.png" alt="pt_09" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.10 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.495</b> | DW Trees: <b>27% -> 6%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_10">
+          <div class="head">
+            <span><b>pt_10</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.36745,70.166339,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.36745, 70.16634)</a>
+          </div>
+          <img src="chips/pt_10.png" alt="pt_10" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.042</b> | DW Trees: <b>6% -> 6%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_11">
+          <div class="head">
+            <span><b>pt_11</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.550233,69.937125,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.55023, 69.93712)</a>
+          </div>
+          <img src="chips/pt_11.png" alt="pt_11" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.054</b> | DW Trees: <b>40% -> 45%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_12">
+          <div class="head">
+            <span><b>pt_12</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.880434,70.367367,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.88043, 70.36737)</a>
+          </div>
+          <img src="chips/pt_12.png" alt="pt_12" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.153</b> | DW Trees: <b>13% -> 16%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_13">
+          <div class="head">
+            <span><b>pt_13</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.543815,69.88308,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.54382, 69.88308)</a>
+          </div>
+          <img src="chips/pt_13.png" alt="pt_13" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.090</b> | DW Trees: <b>55% -> 42%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_14">
+          <div class="head">
+            <span><b>pt_14</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.617976,69.941466,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.61798, 69.94147)</a>
+          </div>
+          <img src="chips/pt_14.png" alt="pt_14" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.17 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.197</b> | DW Trees: <b>54% -> 23%</b> |
+            SAR: <b>True</b> | FIRMS: <b>True</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_15">
+          <div class="head">
+            <span><b>pt_15</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.703141,70.112413,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.70314, 70.11241)</a>
+          </div>
+          <img src="chips/pt_15.png" alt="pt_15" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.046</b> | DW Trees: <b>53% -> 49%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_16">
+          <div class="head">
+            <span><b>pt_16</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.690166,70.232172,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.69017, 70.23217)</a>
+          </div>
+          <img src="chips/pt_16.png" alt="pt_16" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.21 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.280</b> | DW Trees: <b>5% -> 4%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_17">
+          <div class="head">
+            <span><b>pt_17</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.57628,69.771306,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.57628, 69.77131)</a>
+          </div>
+          <img src="chips/pt_17.png" alt="pt_17" />
+          <div class="meta">
+            Year: <b>2023</b> | Area: <b>0.23 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.510</b> | DW Trees: <b>7% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_18">
+          <div class="head">
+            <span><b>pt_18</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@42.037158,70.71522,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (42.03716, 70.71522)</a>
+          </div>
+          <img src="chips/pt_18.png" alt="pt_18" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.13 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.424</b> | DW Trees: <b>10% -> 4%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_19">
+          <div class="head">
+            <span><b>pt_19</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.601919,69.949872,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.60192, 69.94987)</a>
+          </div>
+          <img src="chips/pt_19.png" alt="pt_19" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.028</b> | DW Trees: <b>68% -> 65%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_20">
+          <div class="head">
+            <span><b>pt_20</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@42.123722,70.902707,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (42.12372, 70.90271)</a>
+          </div>
+          <img src="chips/pt_20.png" alt="pt_20" />
+          <div class="meta">
+            Year: <b>2020</b> | Area: <b>0.17 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.376</b> | DW Trees: <b>50% -> 27%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_21">
+          <div class="head">
+            <span><b>pt_21</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.562351,70.056267,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.56235, 70.05627)</a>
+          </div>
+          <img src="chips/pt_21.png" alt="pt_21" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.062</b> | DW Trees: <b>14% -> 24%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_22">
+          <div class="head">
+            <span><b>pt_22</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.97866,70.590292,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.97866, 70.59029)</a>
+          </div>
+          <img src="chips/pt_22.png" alt="pt_22" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.10 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.533</b> | DW Trees: <b>14% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_23">
+          <div class="head">
+            <span><b>pt_23</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.5262,69.901299,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.52620, 69.90130)</a>
+          </div>
+          <img src="chips/pt_23.png" alt="pt_23" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.023</b> | DW Trees: <b>42% -> 47%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_24">
+          <div class="head">
+            <span><b>pt_24</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.916531,70.546363,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.91653, 70.54636)</a>
+          </div>
+          <img src="chips/pt_24.png" alt="pt_24" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.040</b> | DW Trees: <b>4% -> 4%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_25">
+          <div class="head">
+            <span><b>pt_25</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Koksu Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.779437,70.251749,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.77944, 70.25175)</a>
+          </div>
+          <img src="chips/pt_25.png" alt="pt_25" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.11 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.319</b> | DW Trees: <b>40% -> 28%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_26">
+          <div class="head">
+            <span><b>pt_26</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Koksu Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.671367,70.267071,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.67137, 70.26707)</a>
+          </div>
+          <img src="chips/pt_26.png" alt="pt_26" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.055</b> | DW Trees: <b>5% -> 3%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_27">
+          <div class="head">
+            <span><b>pt_27</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.705042,70.087926,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.70504, 70.08793)</a>
+          </div>
+          <img src="chips/pt_27.png" alt="pt_27" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.14 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.278</b> | DW Trees: <b>12% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_28">
+          <div class="head">
+            <span><b>pt_28</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_natural_degradation | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.908438,70.290136,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.90844, 70.29014)</a>
+          </div>
+          <img src="chips/pt_28.png" alt="pt_28" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.14 ha</b> | Cause: <b>natural_degradation</b> |
+            dNDVI_norm: <b>-0.268</b> | DW Trees: <b>26% -> 11%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_29">
+          <div class="head">
+            <span><b>pt_29</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.541568,70.028774,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.54157, 70.02877)</a>
+          </div>
+          <img src="chips/pt_29.png" alt="pt_29" />
+          <div class="meta">
+            Year: <b>2024</b> | Area: <b>0.35 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.447</b> | DW Trees: <b>13% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_30">
+          <div class="head">
+            <span><b>pt_30</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.84774,70.404735,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.84774, 70.40474)</a>
+          </div>
+          <img src="chips/pt_30.png" alt="pt_30" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.283</b> | DW Trees: <b>3% -> 3%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_31">
+          <div class="head">
+            <span><b>pt_31</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_natural_degradation | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.694814,70.16208,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.69481, 70.16208)</a>
+          </div>
+          <img src="chips/pt_31.png" alt="pt_31" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.15 ha</b> | Cause: <b>natural_degradation</b> |
+            dNDVI_norm: <b>-0.207</b> | DW Trees: <b>24% -> 26%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_32">
+          <div class="head">
+            <span><b>pt_32</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.609334,70.135402,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.60933, 70.13540)</a>
+          </div>
+          <img src="chips/pt_32.png" alt="pt_32" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.23 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.235</b> | DW Trees: <b>23% -> 18%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_33">
+          <div class="head">
+            <span><b>pt_33</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.867398,70.449928,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.86740, 70.44993)</a>
+          </div>
+          <img src="chips/pt_33.png" alt="pt_33" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.14 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.284</b> | DW Trees: <b>4% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_34">
+          <div class="head">
+            <span><b>pt_34</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.44571,69.607367,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.44571, 69.60737)</a>
+          </div>
+          <img src="chips/pt_34.png" alt="pt_34" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.240</b> | DW Trees: <b>5% -> 5%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_35">
+          <div class="head">
+            <span><b>pt_35</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.699659,70.168387,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.69966, 70.16839)</a>
+          </div>
+          <img src="chips/pt_35.png" alt="pt_35" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.11 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.244</b> | DW Trees: <b>17% -> 10%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_36">
+          <div class="head">
+            <span><b>pt_36</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.759259,70.054679,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.75926, 70.05468)</a>
+          </div>
+          <img src="chips/pt_36.png" alt="pt_36" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.084</b> | DW Trees: <b>20% -> 18%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_37">
+          <div class="head">
+            <span><b>pt_37</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.536395,70.077303,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.53639, 70.07730)</a>
+          </div>
+          <img src="chips/pt_37.png" alt="pt_37" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.385</b> | DW Trees: <b>55% -> 35%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_38">
+          <div class="head">
+            <span><b>pt_38</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.821895,70.328673,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.82189, 70.32867)</a>
+          </div>
+          <img src="chips/pt_38.png" alt="pt_38" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.177</b> | DW Trees: <b>11% -> 14%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_39">
+          <div class="head">
+            <span><b>pt_39</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.363346,70.117007,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.36335, 70.11701)</a>
+          </div>
+          <img src="chips/pt_39.png" alt="pt_39" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.008</b> | DW Trees: <b>27% -> 33%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_40">
+          <div class="head">
+            <span><b>pt_40</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_natural_degradation | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.688559,70.148149,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.68856, 70.14815)</a>
+          </div>
+          <img src="chips/pt_40.png" alt="pt_40" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>1.16 ha</b> | Cause: <b>natural_degradation</b> |
+            dNDVI_norm: <b>-0.233</b> | DW Trees: <b>26% -> 22%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_41">
+          <div class="head">
+            <span><b>pt_41</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.488581,69.641309,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.48858, 69.64131)</a>
+          </div>
+          <img src="chips/pt_41.png" alt="pt_41" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.332</b> | DW Trees: <b>30% -> 4%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_42">
+          <div class="head">
+            <span><b>pt_42</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@42.015937,70.472923,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (42.01594, 70.47292)</a>
+          </div>
+          <img src="chips/pt_42.png" alt="pt_42" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.12 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.330</b> | DW Trees: <b>47% -> 9%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_43">
+          <div class="head">
+            <span><b>pt_43</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Pskem Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.805688,70.23962,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.80569, 70.23962)</a>
+          </div>
+          <img src="chips/pt_43.png" alt="pt_43" />
+          <div class="meta">
+            Year: <b>2022</b> | Area: <b>0.16 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.451</b> | DW Trees: <b>40% -> 6%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_44">
+          <div class="head">
+            <span><b>pt_44</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.514616,69.716946,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.51462, 69.71695)</a>
+          </div>
+          <img src="chips/pt_44.png" alt="pt_44" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.19 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.445</b> | DW Trees: <b>26% -> 6%</b> |
+            SAR: <b>True</b> | FIRMS: <b>True</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_45">
+          <div class="head">
+            <span><b>pt_45</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.522428,69.66094,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.52243, 69.66094)</a>
+          </div>
+          <img src="chips/pt_45.png" alt="pt_45" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.059</b> | DW Trees: <b>4% -> 4%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_46">
+          <div class="head">
+            <span><b>pt_46</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.642651,69.805779,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.64265, 69.80578)</a>
+          </div>
+          <img src="chips/pt_46.png" alt="pt_46" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.055</b> | DW Trees: <b>40% -> 47%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_47">
+          <div class="head">
+            <span><b>pt_47</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.530765,69.869837,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.53077, 69.86984)</a>
+          </div>
+          <img src="chips/pt_47.png" alt="pt_47" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.074</b> | DW Trees: <b>15% -> 9%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_48">
+          <div class="head">
+            <span><b>pt_48</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.572464,70.013432,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.57246, 70.01343)</a>
+          </div>
+          <img src="chips/pt_48.png" alt="pt_48" />
+          <div class="meta">
+            Year: <b>2024</b> | Area: <b>0.12 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.243</b> | DW Trees: <b>22% -> 10%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_49">
+          <div class="head">
+            <span><b>pt_49</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.761379,70.196783,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.76138, 70.19678)</a>
+          </div>
+          <img src="chips/pt_49.png" alt="pt_49" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.018</b> | DW Trees: <b>69% -> 72%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_50">
+          <div class="head">
+            <span><b>pt_50</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.64013,69.958238,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.64013, 69.95824)</a>
+          </div>
+          <img src="chips/pt_50.png" alt="pt_50" />
+          <div class="meta">
+            Year: <b>2024</b> | Area: <b>0.10 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.312</b> | DW Trees: <b>3% -> 3%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_51">
+          <div class="head">
+            <span><b>pt_51</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.486388,69.951537,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.48639, 69.95154)</a>
+          </div>
+          <img src="chips/pt_51.png" alt="pt_51" />
+          <div class="meta">
+            Year: <b>2020</b> | Area: <b>0.13 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.314</b> | DW Trees: <b>52% -> 14%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_52">
+          <div class="head">
+            <span><b>pt_52</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.45467,70.094687,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.45467, 70.09469)</a>
+          </div>
+          <img src="chips/pt_52.png" alt="pt_52" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.12 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.229</b> | DW Trees: <b>22% -> 28%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_53">
+          <div class="head">
+            <span><b>pt_53</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | non_forest_edge_hard_neg | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.503558,70.00319,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.50356, 70.00319)</a>
+          </div>
+          <img src="chips/pt_53.png" alt="pt_53" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>+0.030</b> | DW Trees: <b>17% -> 21%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_54">
+          <div class="head">
+            <span><b>pt_54</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_logging | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.671229,70.115287,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.67123, 70.11529)</a>
+          </div>
+          <img src="chips/pt_54.png" alt="pt_54" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.13 ha</b> | Cause: <b>logging</b> |
+            dNDVI_norm: <b>-0.225</b> | DW Trees: <b>23% -> 22%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_55">
+          <div class="head">
+            <span><b>pt_55</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_fire | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.462024,70.235626,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.46202, 70.23563)</a>
+          </div>
+          <img src="chips/pt_55.png" alt="pt_55" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.62 ha</b> | Cause: <b>fire</b> |
+            dNDVI_norm: <b>-0.376</b> | DW Trees: <b>28% -> 7%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_56">
+          <div class="head">
+            <span><b>pt_56</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.537849,69.920283,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.53785, 69.92028)</a>
+          </div>
+          <img src="chips/pt_56.png" alt="pt_56" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.019</b> | DW Trees: <b>58% -> 60%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_57">
+          <div class="head">
+            <span><b>pt_57</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_construction | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.515757,69.998765,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.51576, 69.99877)</a>
+          </div>
+          <img src="chips/pt_57.png" alt="pt_57" />
+          <div class="meta">
+            Year: <b>2025</b> | Area: <b>0.13 ha</b> | Cause: <b>construction</b> |
+            dNDVI_norm: <b>-0.313</b> | DW Trees: <b>45% -> 5%</b> |
+            SAR: <b>True</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_58">
+          <div class="head">
+            <span><b>pt_58</b> <span class="badge loss">Pred: LOSS</span>
+            | loss_natural_degradation | Chimgan, Beldersay &amp; Charvak Shore</span>
+            <a href="https://www.google.com/maps/@41.535601,70.070697,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.53560, 70.07070)</a>
+          </div>
+          <img src="chips/pt_58.png" alt="pt_58" />
+          <div class="meta">
+            Year: <b>2019</b> | Area: <b>0.14 ha</b> | Cause: <b>natural_degradation</b> |
+            dNDVI_norm: <b>-0.237</b> | DW Trees: <b>32% -> 17%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_59">
+          <div class="head">
+            <span><b>pt_59</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | steep_shadow_hard_neg | Chatkal Valley (Ugam-Chatkal NP)</span>
+            <a href="https://www.google.com/maps/@41.409576,70.350148,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.40958, 70.35015)</a>
+          </div>
+          <img src="chips/pt_59.png" alt="pt_59" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.006</b> | DW Trees: <b>60% -> 66%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div>
+        <div class="card" data-pid="pt_60">
+          <div class="head">
+            <span><b>pt_60</b> <span class="badge noloss">Pred: NO LOSS</span>
+            | stable_forest | Other Bostanlyk Foothills &amp; Ridges</span>
+            <a href="https://www.google.com/maps/@41.598852,69.809194,17z/data=!3m1!1e3" target="_blank">Open Google Maps Satellite (41.59885, 69.80919)</a>
+          </div>
+          <img src="chips/pt_60.png" alt="pt_60" />
+          <div class="meta">
+            Year: <b>0</b> | Area: <b>0.00 ha</b> | Cause: <b>none</b> |
+            dNDVI_norm: <b>-0.144</b> | DW Trees: <b>44% -> 38%</b> |
+            SAR: <b>False</b> | FIRMS: <b>False</b>
+          </div>
+        </div></div>
+</body>
+</html>

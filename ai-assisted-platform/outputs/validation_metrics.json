@@ -1,0 +1,120 @@
+{
+  "sample_size": 60,
+  "positives_predicted": 30,
+  "negatives_predicted": 30,
+  "confusion_matrix": {
+    "tn": 28,
+    "fp": 6,
+    "fn": 2,
+    "tp": 24
+  },
+  "precision": 0.8,
+  "recall": 0.9231,
+  "f1_score": 0.8571,
+  "overall_accuracy": 0.8667,
+  "cohen_kappa": 0.7333,
+  "precision_ci95": [
+    0.6269,
+    0.905
+  ],
+  "recall_ci95": [
+    0.7586,
+    0.9786
+  ],
+  "accuracy_ci95": [
+    0.7583,
+    0.9309
+  ],
+  "per_cause_precision": {
+    "fire": {
+      "n": 8,
+      "tp": 8,
+      "fp": 0,
+      "precision": 1.0
+    },
+    "construction": {
+      "n": 8,
+      "tp": 8,
+      "fp": 0,
+      "precision": 1.0
+    },
+    "logging": {
+      "n": 10,
+      "tp": 6,
+      "fp": 4,
+      "precision": 0.6
+    },
+    "natural_degradation": {
+      "n": 4,
+      "tp": 2,
+      "fp": 2,
+      "precision": 0.5
+    }
+  },
+  "per_stratum": {
+    "loss_construction": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "loss_fire": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "loss_logging": {
+      "n": 10,
+      "correct": 6,
+      "accuracy": 0.6
+    },
+    "loss_natural_degradation": {
+      "n": 4,
+      "correct": 2,
+      "accuracy": 0.5
+    },
+    "non_forest_edge_hard_neg": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "stable_forest": {
+      "n": 18,
+      "correct": 17,
+      "accuracy": 0.9444
+    },
+    "steep_shadow_hard_neg": {
+      "n": 6,
+      "correct": 5,
+      "accuracy": 0.8333
+    }
+  },
+  "baselines": {
+    "hansen_gfc_2025_v1_13": {
+      "hansen_loss_2018_2025_ha": 31.41,
+      "hansen_loss_2019_2025_ha": 30.78,
+      "xolis_loss_at_30m_grid_ha": 1062.72,
+      "exact_30m_overlap_ha": 12.96,
+      "within_30m_buffer_overlap_ha": 17.55,
+      "hansen_recall_exact_pct": 42.1,
+      "hansen_recall_buf30_pct": 57.0,
+      "annual_area_pearson_r": 0.985,
+      "small_01_05ha_total_patches": 1499,
+      "small_01_05ha_missed_by_hansen_patches": 1495,
+      "small_01_05ha_missed_by_hansen_ha": 274.54
+    },
+    "esa_worldcover_2021": {
+      "wc_trees_ha": 37223.22,
+      "intersection_ha": 36958.74,
+      "union_ha": 38339.06,
+      "iou_2018_mask_vs_wc": 0.964,
+      "wc_trees_recall_pct": 99.29
+    },
+    "dynamic_world_v1": {
+      "stable_forest_mean_dw_trees_delta_pct": 3.7,
+      "detected_loss_mean_dw_trees_delta_pct": -8.92,
+      "construction_mean_dw_built_delta_pct": 19.5,
+      "non_construction_mean_dw_built_delta_pct": 0.93
+    },
+    "glad_radd_coverage_note": "Per Challenge 4 PDF Section 5, GLAD/RADD alerts are primarily calibrated for humid tropical and primary forest biomes; absence of GLAD/RADD alerts in temperate semi-arid mountain juniper/deciduous forests of Bostanlyk does not establish absence of forest loss."
+  }
+}
